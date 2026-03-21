@@ -1,0 +1,11 @@
+node_modules
+.env
+route_log.jsonl
+npm-debug.log
+.git
+.gitignore
+Dockerfile
+docker-compose.yml
+task.md
+implementation_plan.md
+walkthrough.md

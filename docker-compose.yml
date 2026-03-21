@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  llm-router:
+    build: .
+    container_name: llm-prompt-router
+    env_file:
+      - .env
+    volumes:
+      - ./route_log.jsonl:/app/route_log.jsonl
+    command: ["npm", "run", "test:router"]
+    restart: "no"
